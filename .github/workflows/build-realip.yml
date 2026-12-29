@@ -1,0 +1,61 @@
+name: Build RealIP.sgmodule
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'RealIP.list'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate RealIP.sgmodule from RealIP.list
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+
+          lines = Path("RealIP.list").read_text(encoding="utf-8").splitlines()
+          items = []
+          for raw in lines:
+              line = raw.strip()
+              if not line or line.startswith("#"):
+                  continue
+              parts = [p.strip() for p in line.split(",")]
+              if len(parts) < 2:
+                  continue
+              rule_type, val = parts[0].upper(), parts[1]
+              if rule_type == "DOMAIN-SUFFIX":
+                  items.append(f"*.{val}")
+                  items.append(val)
+              elif rule_type == "DOMAIN":
+                  items.append(val)
+
+          seen = set()
+          unique_items = [x for x in items if not (x in seen or seen.add(x))]
+
+          content = (
+              "#!name=Freelf Real-IP\n"
+              "#!desc=自动从 RealIP.list 生成，强制返回真实 IP（Surge / Shadowrocket 共用）\n"
+              "\n"
+              "[General]\n"
+              f"always-real-ip = %APPEND% {', '.join(unique_items)}\n"
+          )
+          Path("RealIP.sgmodule").write_text(content, encoding="utf-8")
+          PY
+
+      - name: Commit updated RealIP.sgmodule
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add RealIP.sgmodule
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: sync RealIP.sgmodule from RealIP.list"
+            git push
+          fi

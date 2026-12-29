@@ -1,0 +1,11 @@
+# 统一 Real-IP & 优先直连清单（唯一需要手动编辑的源文件）
+# 修改本文件并推送到 main 分支后，GitHub Action 会自动更新 RealIP.sgmodule：
+#   - 公司/新电脑 Clash (Mihomo)：通过 rule-providers 直接引用本文件（fake-ip-filter 的 rule-set:RealIP + DIRECT 规则）
+#   - 家里 Surge & 手机 Shadowrocket：安装自动生成的 RealIP.sgmodule 模块 + 引用本文件直连
+
+DOMAIN-SUFFIX,tailscale.com
+DOMAIN-SUFFIX,tailscale.io
+DOMAIN-SUFFIX,ts.net
+DOMAIN-SUFFIX,cloud.freelf.me
+DOMAIN-SUFFIX,kuaishou.com
+DOMAIN-SUFFIX,corp.kuaishou.com

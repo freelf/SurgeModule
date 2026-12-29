@@ -1,0 +1,5 @@
+#!name=Freelf Real-IP
+#!desc=自动从 RealIP.list 生成，强制返回真实 IP（Surge / Shadowrocket 共用）
+
+[General]
+always-real-ip = %APPEND% *.tailscale.com, tailscale.com, *.tailscale.io, tailscale.io, *.ts.net, ts.net, *.cloud.freelf.me, cloud.freelf.me, *.kuaishou.com, kuaishou.com, *.corp.kuaishou.com, corp.kuaishou.com
