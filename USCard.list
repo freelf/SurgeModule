@@ -1,0 +1,129 @@
+# 美区银行 / 美卡 / 券商 / 信用局 专用规则集（Surge RULE-SET）
+# 用法：将本文件放到与 Surge 配置文件相同的目录（如 iCloud Drive/Surge/），
+# 或上传到自己的 GitHub/Gist，在 [Rule] 中引用：
+#   RULE-SET,USCard.list,美卡,no-resolve
+
+# ==================== 美国主流商业银行 & 发卡行 ====================
+# Chase (JPMorgan)
+DOMAIN-SUFFIX,chase.com
+DOMAIN-SUFFIX,chasecdn.com
+DOMAIN-SUFFIX,jpmorgan.com
+DOMAIN-SUFFIX,jpmorganchase.com
+
+# American Express (Amex)
+DOMAIN-SUFFIX,americanexpress.com
+DOMAIN-SUFFIX,aexp-static.com
+DOMAIN-SUFFIX,amex.com
+
+# Citi (Citibank)
+DOMAIN-SUFFIX,citi.com
+DOMAIN-SUFFIX,citibank.com
+DOMAIN-SUFFIX,citibankonline.com
+DOMAIN-SUFFIX,citicards.com
+DOMAIN-SUFFIX,citi.io
+
+# Capital One
+DOMAIN-SUFFIX,capitalone.com
+DOMAIN-SUFFIX,capitalone360.com
+DOMAIN-SUFFIX,capitalone.io
+
+# Bank of America & Merrill
+DOMAIN-SUFFIX,bankofamerica.com
+DOMAIN-SUFFIX,bofa.com
+DOMAIN-SUFFIX,bac-assets.com
+DOMAIN-SUFFIX,ml.com
+DOMAIN-SUFFIX,merrilledge.com
+
+# Wells Fargo
+DOMAIN-SUFFIX,wellsfargo.com
+DOMAIN-SUFFIX,wf.com
+DOMAIN-SUFFIX,wellsfargomedia.com
+
+# U.S. Bank
+DOMAIN-SUFFIX,usbank.com
+
+# Discover
+DOMAIN-SUFFIX,discover.com
+DOMAIN-SUFFIX,discovercard.com
+
+# Barclays US
+DOMAIN-SUFFIX,barclaysus.com
+DOMAIN-SUFFIX,barclaycardus.com
+
+# HSBC US
+DOMAIN-SUFFIX,us.hsbc.com
+DOMAIN-SUFFIX,hsbcusa.com
+
+# East West Bank (华美银行 / Velo) & Cathay Bank (国泰银行)
+DOMAIN-SUFFIX,eastwestbank.com
+DOMAIN-SUFFIX,velobank.com
+DOMAIN-SUFFIX,cathaybank.com
+
+# 其他主流美卡 / 银行 / 信用社
+DOMAIN-SUFFIX,pnc.com
+DOMAIN-SUFFIX,tdbank.com
+DOMAIN-SUFFIX,truist.com
+DOMAIN-SUFFIX,ally.com
+DOMAIN-SUFFIX,synchrony.com
+DOMAIN-SUFFIX,synchronybank.com
+DOMAIN-SUFFIX,mysynchrony.com
+DOMAIN-SUFFIX,biltrewards.com
+DOMAIN-SUFFIX,card.apple.com
+DOMAIN-SUFFIX,marcus.com
+DOMAIN-SUFFIX,sofi.com
+DOMAIN-SUFFIX,chime.com
+DOMAIN-SUFFIX,navyfederal.org
+DOMAIN-SUFFIX,usaa.com
+DOMAIN-SUFFIX,penfed.org
+
+# ==================== 美国券商 & 理财账户 ====================
+# Charles Schwab (嘉信理财)
+DOMAIN-SUFFIX,schwab.com
+DOMAIN-SUFFIX,schwabcdn.com
+
+# Fidelity (富达)
+DOMAIN-SUFFIX,fidelity.com
+
+# Interactive Brokers (盈透)
+DOMAIN-SUFFIX,interactivebrokers.com
+DOMAIN-SUFFIX,ibkr.com
+
+# Robinhood / Firstrade / Vanguard / E*TRADE
+DOMAIN-SUFFIX,robinhood.com
+DOMAIN-SUFFIX,firstrade.com
+DOMAIN-SUFFIX,vanguard.com
+DOMAIN-SUFFIX,etrade.com
+
+# ==================== 支付 / 跨境汇款 / 银行绑定 ====================
+# Wise / Mercury / Relay / Venmo / Cash App / Zelle / Payoneer / Revolut / Remitly
+DOMAIN-SUFFIX,wise.com
+DOMAIN-SUFFIX,transferwise.com
+DOMAIN-SUFFIX,mercury.com
+DOMAIN-SUFFIX,relayfi.com
+DOMAIN-SUFFIX,venmo.com
+DOMAIN-SUFFIX,cash.app
+DOMAIN-SUFFIX,zellepay.com
+DOMAIN-SUFFIX,payoneer.com
+DOMAIN-SUFFIX,revolut.com
+DOMAIN-SUFFIX,remitly.com
+
+# Plaid（美国银行账户验证/绑定）
+DOMAIN-SUFFIX,plaid.com
+
+# ==================== 美国三大信用局 & 信用分 ====================
+DOMAIN-SUFFIX,experian.com
+DOMAIN-SUFFIX,equifax.com
+DOMAIN-SUFFIX,myequifax.com
+DOMAIN-SUFFIX,transunion.com
+DOMAIN-SUFFIX,creditkarma.com
+DOMAIN-SUFFIX,myfico.com
+DOMAIN-SUFFIX,annualcreditreport.com
+DOMAIN-SUFFIX,chexsystems.com
+
+# ==================== 美国税务 / 身份验证 / 邮寄地址 ====================
+DOMAIN-SUFFIX,irs.gov
+DOMAIN-SUFFIX,id.me
+DOMAIN-SUFFIX,usps.com
+DOMAIN-SUFFIX,anytimemailbox.com
+DOMAIN-SUFFIX,ipostal1.com
+DOMAIN-SUFFIX,physicaladdress.com
